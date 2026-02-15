@@ -1,4 +1,4 @@
-# Assets Visualisation
+# Compound Interest Assets Visualisation
 
 Small Python project to simulate long-term portfolio growth from fixed monthly contributions and visualize results with charts.
 
